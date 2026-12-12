@@ -1,0 +1,8 @@
+# Timestamp: 2026-12-12 | Version: 8.1-beta.1
+# Author & Credits: https://www.alawise.es/1-s
+[Desktop Entry]
+Type=Application
+Name=Registrar equipo AUX
+Exec=sudo /usr/local/bin/aux-observe registrar
+Terminal=true
+Categories=System;
